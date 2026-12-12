@@ -1,14 +1,21 @@
 Loan EMI Calculator
+---
 A simple Loan EMI Calculator built using React and TypeScript.
 ---
 Features
+---
 Calculate Monthly EMI
+--
 Calculate Total Interest Payable
+--
 Calculate Total Payment Amount
+--
 Input validation for empty and invalid values
+--
 Handles zero-interest loan scenarios
 ---
 Technologies Used
+--
 React
 TypeScript
 CSS
