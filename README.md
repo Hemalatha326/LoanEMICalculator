@@ -1,8 +1,8 @@
-Loan EMI Calculator
+#Loan EMI Calculator#
 ---
 A simple Loan EMI Calculator built using React and TypeScript.
 ---
-Features
+#Features#
 ---
 Calculate Monthly EMI
 --
@@ -14,21 +14,21 @@ Input validation for empty and invalid values
 --
 Handles zero-interest loan scenarios
 ---
-Technologies Used
+#Technologies Used#
 --
 React
 TypeScript
 CSS
 ---
-EMI Formula
+#EMI Formula#
 EMI = [P × R × (1 + R)^N] / [(1 + R)^N - 1]
 ---
-Where:
+##Where:##
 P = Loan Amount
 R = Monthly Interest Rate
 N = Number of Monthly Installments
 ---
-How to Run
+##How to Run##
 --
 Clone the repository:
 git clone https://github.com/Hemalatha326/LoanEMICalculator.git
